@@ -6,6 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		ED33D5A22E3F473600D04B4B /* MainQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED33D5A12E3F473600D04B4B /* MainQuizView.swift */; };
+		ED33D5A62E3F63F900D04B4B /* AgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED33D5A52E3F63F900D04B4B /* AgeView.swift */; };
+		ED33D5A82E3F7F1400D04B4B /* PersonalizeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED33D5A72E3F7F1400D04B4B /* PersonalizeView.swift */; };
+		ED33D5AA2E40A96000D04B4B /* RoundedOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED33D5A92E40A96000D04B4B /* RoundedOption.swift */; };
+		ED3FD1802E44BF81004E81E9 /* ImageTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED3FD17F2E44BF81004E81E9 /* ImageTextView.swift */; };
+		ED3FD1822E48ADF9004E81E9 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED3FD1812E48ADF9004E81E9 /* Home.swift */; };
+		ED4F50752E54795500F1CF34 /* GameLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4F50742E54795500F1CF34 /* GameLevel.swift */; };
+		ED4F50772E55AAFE00F1CF34 /* RoundedCorner.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4F50762E55AAFE00F1CF34 /* RoundedCorner.swift */; };
+		ED5BB8EE2E4B33E500045D43 /* LandingTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8ED2E4B33E500045D43 /* LandingTabView.swift */; };
+		ED5BB8F02E4B388000045D43 /* TopBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8EF2E4B388000045D43 /* TopBarView.swift */; };
+		ED5BB8F22E4B3D6300045D43 /* PremiumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8F12E4B3D6300045D43 /* PremiumView.swift */; };
+		ED5BB8F42E4B3EFE00045D43 /* PremiumCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8F32E4B3EFE00045D43 /* PremiumCardView.swift */; };
+		ED5BB8F62E4B3FD300045D43 /* HamoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8F52E4B3FD300045D43 /* HamoView.swift */; };
+		ED5BB8F82E4B401200045D43 /* MissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8F72E4B401200045D43 /* MissionsView.swift */; };
+		ED5BB8FA2E4B403800045D43 /* StoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8F92E4B403800045D43 /* StoreView.swift */; };
+		ED5BB8FC2E4DC6CB00045D43 /* PlaygroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5BB8FB2E4DC6CB00045D43 /* PlaygroundView.swift */; };
+		EDDBA78C2E5C36770030714A /* LevelCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDBA78B2E5C36770030714A /* LevelCompleteView.swift */; };
+		EDDBA78E2E5C607D0030714A /* LawnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDBA78D2E5C607D0030714A /* LawnView.swift */; };
+		EDF2FCE82E43669B00B308DD /* NameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF2FCE72E43669B00B308DD /* NameView.swift */; };
+		EDF2FCEA2E436E4E00B308DD /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF2FCE92E436E4E00B308DD /* SplashView.swift */; };
+		EDF2FCEE2E448A2300B308DD /* LandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF2FCED2E448A2300B308DD /* LandingView.swift */; };
+		EDF2FCF02E44AE9C00B308DD /* CustomLinearProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF2FCEF2E44AE9C00B308DD /* CustomLinearProgressBar.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		EDC786FB2E38B091002B6268 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,12 +49,39 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		ED33D5A12E3F473600D04B4B /* MainQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainQuizView.swift; sourceTree = "<group>"; };
+		ED33D5A52E3F63F900D04B4B /* AgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgeView.swift; sourceTree = "<group>"; };
+		ED33D5A72E3F7F1400D04B4B /* PersonalizeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalizeView.swift; sourceTree = "<group>"; };
+		ED33D5A92E40A96000D04B4B /* RoundedOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundedOption.swift; sourceTree = "<group>"; };
+		ED3FD17F2E44BF81004E81E9 /* ImageTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageTextView.swift; sourceTree = "<group>"; };
+		ED3FD1812E48ADF9004E81E9 /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
+		ED4F50742E54795500F1CF34 /* GameLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLevel.swift; sourceTree = "<group>"; };
+		ED4F50762E55AAFE00F1CF34 /* RoundedCorner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundedCorner.swift; sourceTree = "<group>"; };
+		ED5BB8ED2E4B33E500045D43 /* LandingTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingTabView.swift; sourceTree = "<group>"; };
+		ED5BB8EF2E4B388000045D43 /* TopBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopBarView.swift; sourceTree = "<group>"; };
+		ED5BB8F12E4B3D6300045D43 /* PremiumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumView.swift; sourceTree = "<group>"; };
+		ED5BB8F32E4B3EFE00045D43 /* PremiumCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumCardView.swift; sourceTree = "<group>"; };
+		ED5BB8F52E4B3FD300045D43 /* HamoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HamoView.swift; sourceTree = "<group>"; };
+		ED5BB8F72E4B401200045D43 /* MissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionsView.swift; sourceTree = "<group>"; };
+		ED5BB8F92E4B403800045D43 /* StoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreView.swift; sourceTree = "<group>"; };
+		ED5BB8FB2E4DC6CB00045D43 /* PlaygroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaygroundView.swift; sourceTree = "<group>"; };
 		EDC786EB2E38B08F002B6268 /* Myapp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Myapp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EDC786FA2E38B091002B6268 /* MyappTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyappTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EDC787042E38B091002B6268 /* MyappUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyappUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDDBA78B2E5C36770030714A /* LevelCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelCompleteView.swift; sourceTree = "<group>"; };
+		EDDBA78D2E5C607D0030714A /* LawnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LawnView.swift; sourceTree = "<group>"; };
+		EDF2FCE72E43669B00B308DD /* NameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameView.swift; sourceTree = "<group>"; };
+		EDF2FCE92E436E4E00B308DD /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		EDF2FCED2E448A2300B308DD /* LandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingView.swift; sourceTree = "<group>"; };
+		EDF2FCEF2E44AE9C00B308DD /* CustomLinearProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomLinearProgressBar.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		ED4F50E12E5B225D00F1CF34 /* Data */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Data;
+			sourceTree = "<group>";
+		};
 		EDC786ED2E38B08F002B6268 /* Myapp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Myapp;
@@ -72,9 +124,40 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		ED33D5A02E3F46E500D04B4B /* Quiz */ = {
+			isa = PBXGroup;
+			children = (
+				ED4F50E12E5B225D00F1CF34 /* Data */,
+				ED33D5A12E3F473600D04B4B /* MainQuizView.swift */,
+				EDDBA78B2E5C36770030714A /* LevelCompleteView.swift */,
+				ED5BB8FB2E4DC6CB00045D43 /* PlaygroundView.swift */,
+				EDDBA78D2E5C607D0030714A /* LawnView.swift */,
+				ED4F50742E54795500F1CF34 /* GameLevel.swift */,
+				ED33D5A52E3F63F900D04B4B /* AgeView.swift */,
+				EDF2FCE92E436E4E00B308DD /* SplashView.swift */,
+				ED3FD1812E48ADF9004E81E9 /* Home.swift */,
+				EDF2FCEF2E44AE9C00B308DD /* CustomLinearProgressBar.swift */,
+				ED33D5A72E3F7F1400D04B4B /* PersonalizeView.swift */,
+				ED3FD17F2E44BF81004E81E9 /* ImageTextView.swift */,
+				ED4F50762E55AAFE00F1CF34 /* RoundedCorner.swift */,
+				EDF2FCE72E43669B00B308DD /* NameView.swift */,
+				EDF2FCED2E448A2300B308DD /* LandingView.swift */,
+				ED33D5A92E40A96000D04B4B /* RoundedOption.swift */,
+				ED5BB8ED2E4B33E500045D43 /* LandingTabView.swift */,
+				ED5BB8F92E4B403800045D43 /* StoreView.swift */,
+				ED5BB8F72E4B401200045D43 /* MissionsView.swift */,
+				ED5BB8F52E4B3FD300045D43 /* HamoView.swift */,
+				ED5BB8F32E4B3EFE00045D43 /* PremiumCardView.swift */,
+				ED5BB8F12E4B3D6300045D43 /* PremiumView.swift */,
+				ED5BB8EF2E4B388000045D43 /* TopBarView.swift */,
+			);
+			path = Quiz;
+			sourceTree = "<group>";
+		};
 		EDC786E22E38B08F002B6268 = {
 			isa = PBXGroup;
 			children = (
+				ED33D5A02E3F46E500D04B4B /* Quiz */,
 				EDC786ED2E38B08F002B6268 /* Myapp */,
 				EDC786FD2E38B091002B6268 /* MyappTests */,
 				EDC787072E38B091002B6268 /* MyappUITests */,
@@ -108,6 +191,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				ED4F50E12E5B225D00F1CF34 /* Data */,
 				EDC786ED2E38B08F002B6268 /* Myapp */,
 			);
 			name = Myapp;
@@ -236,6 +320,28 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ED33D5A82E3F7F1400D04B4B /* PersonalizeView.swift in Sources */,
+				ED33D5AA2E40A96000D04B4B /* RoundedOption.swift in Sources */,
+				ED3FD1822E48ADF9004E81E9 /* Home.swift in Sources */,
+				ED4F50752E54795500F1CF34 /* GameLevel.swift in Sources */,
+				ED3FD1802E44BF81004E81E9 /* ImageTextView.swift in Sources */,
+				EDDBA78E2E5C607D0030714A /* LawnView.swift in Sources */,
+				EDF2FCE82E43669B00B308DD /* NameView.swift in Sources */,
+				EDF2FCEA2E436E4E00B308DD /* SplashView.swift in Sources */,
+				EDF2FCEE2E448A2300B308DD /* LandingView.swift in Sources */,
+				ED5BB8F62E4B3FD300045D43 /* HamoView.swift in Sources */,
+				ED5BB8F42E4B3EFE00045D43 /* PremiumCardView.swift in Sources */,
+				ED5BB8F02E4B388000045D43 /* TopBarView.swift in Sources */,
+				ED4F50772E55AAFE00F1CF34 /* RoundedCorner.swift in Sources */,
+				ED5BB8EE2E4B33E500045D43 /* LandingTabView.swift in Sources */,
+				ED5BB8FA2E4B403800045D43 /* StoreView.swift in Sources */,
+				ED5BB8FC2E4DC6CB00045D43 /* PlaygroundView.swift in Sources */,
+				EDDBA78C2E5C36770030714A /* LevelCompleteView.swift in Sources */,
+				ED5BB8F22E4B3D6300045D43 /* PremiumView.swift in Sources */,
+				ED5BB8F82E4B401200045D43 /* MissionsView.swift in Sources */,
+				EDF2FCF02E44AE9C00B308DD /* CustomLinearProgressBar.swift in Sources */,
+				ED33D5A22E3F473600D04B4B /* MainQuizView.swift in Sources */,
+				ED33D5A62E3F63F900D04B4B /* AgeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
